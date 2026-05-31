@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "934538962163",
+    "project_id": "food-store-database",
+    "storage_bucket": "food-store-database.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934538962163:android:b31f6559b311011b1e0386",
+        "android_client_info": {
+          "package_name": "com.example.food_stores"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArhIBJBVG-FqZYw4-ioi-icvwvZ2TH5mw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934538962163:android:201760183bb6ec641e0386",
+        "android_client_info": {
+          "package_name": "com.project_a"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArhIBJBVG-FqZYw4-ioi-icvwvZ2TH5mw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

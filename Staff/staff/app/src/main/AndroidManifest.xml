@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.project_a">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:label="Quản Lý Quán"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ProjectA"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config">
+
+        <!-- Màn hình chính -->
+        <activity
+            android:name=".UILogin.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".StaffTableActivity" android:exported="false" />
+        <activity android:name=".StaffTableRequestDetailActivity" android:exported="false" />
+        <activity android:name=".StaffOrderActivity" android:exported="false" />
+        <activity android:name=".OrderDetailActivity" android:exported="false" />
+        <activity android:name=".StaffProfileActivity" android:exported="false" />
+        <activity android:name=".admin.AdminHomeActivity" android:exported="false" />
+        <activity android:name=".admin.UserManagementActivity" android:exported="false" />
+        <activity android:name=".admin.FoodManagementActivity" android:exported="false" />
+        <activity android:name=".admin.StorageActivity" android:exported="false" />
+        <activity android:name=".UILogin.RegisterActivity" />
+        <activity android:name=".UILogin.ForgotPasswordOptionActivity" />
+        <activity android:name=".UILogin.ResetPasswordActivity" />
+        <activity android:name=".UILogin.VerifyEmailActivity" />
+
+        <!-- Màn hình Khách hàng -->
+        <activity android:name=".CustomerHomeActivity" android:exported="false" />
+        <activity android:name=".CustomerTableActivity" android:exported="false" />
+        <activity android:name=".CustomerMenuActivity" android:exported="false" />
+        <activity android:name=".CustomerCartActivity" android:exported="false" />
+        <activity android:name=".CustomerOrderActivity" android:exported="false" />
+        <activity android:name=".CustomerProfileActivity" android:exported="false" />
+        <activity android:name=".CustomerChatBotActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

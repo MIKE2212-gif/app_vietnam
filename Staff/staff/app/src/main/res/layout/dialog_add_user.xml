@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_header_card"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Thêm User mới"
+        android:textColor="#3A2A1A"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Tên đăng nhập -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tên đăng nhập *"
+        android:textColor="#8A6A4A"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+    <EditText
+        android:id="@+id/etUserName"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@drawable/bg_search_box"
+        android:hint="username"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:textColor="#3A2A1A"
+        android:textColorHint="#B09070"
+        android:singleLine="true"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Email -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email *"
+        android:textColor="#8A6A4A"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+    <EditText
+        android:id="@+id/etUserEmail"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@drawable/bg_search_box"
+        android:hint="email@example.com"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:textColor="#3A2A1A"
+        android:textColorHint="#B09070"
+        android:inputType="textEmailAddress"
+        android:singleLine="true"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Số điện thoại -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Số điện thoại"
+        android:textColor="#8A6A4A"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+    <EditText
+        android:id="@+id/etUserPhone"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@drawable/bg_search_box"
+        android:hint="0901 234 567"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:textColor="#3A2A1A"
+        android:textColorHint="#B09070"
+        android:inputType="phone"
+        android:singleLine="true"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Mật khẩu -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mật khẩu *"
+        android:textColor="#8A6A4A"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+    <EditText
+        android:id="@+id/etUserPass"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@drawable/bg_search_box"
+        android:hint="Mật khẩu"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:textColor="#3A2A1A"
+        android:textColorHint="#B09070"
+        android:inputType="textPassword"
+        android:singleLine="true"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Vai trò -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vai trò"
+        android:textColor="#8A6A4A"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+    <Spinner
+        android:id="@+id/spUserRole"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@drawable/bg_search_box"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="4dp">
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="Huỷ"
+            android:textColor="#3A2A1A"
+            android:backgroundTint="#E8DDD4"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:text="Lưu"
+            android:textColor="#F0E8DF"
+            android:backgroundTint="#3A2A1A"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp">
+
+    <!-- Row 1: Icon + Name + Status Tag -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Icon (emoji) -->
+        <TextView
+            android:id="@+id/tvIcon"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:layout_marginEnd="10dp" />
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/tvIngredientName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="#3A2A1A"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Status Tag -->
+        <TextView
+            android:id="@+id/tvStatusTag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="3dp"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Row 2: Qty info -->
+    <TextView
+        android:id="@+id/tvQtyInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#7A5230"
+        android:textSize="12sp"
+        android:layout_marginTop="6dp"
+        android:layout_marginStart="46dp" />
+
+    <!-- Progress bar -->
+    <ProgressBar
+        android:id="@+id/progressStock"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginStart="46dp"
+        android:max="100"
+        android:progress="50" />
+
+    <!-- Row 3: Action buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="8dp">
+
+        <!-- Confirm restock button (chỉ hiện khi LOW/CRITICAL) -->
+        <ImageButton
+            android:id="@+id/btnConfirm"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_btn_icon"
+            android:src="@drawable/ic_check"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:layout_marginEnd="6dp"
+            android:visibility="gone" />
+
+        <!-- Edit button -->
+        <ImageButton
+            android:id="@+id/btnEdit"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_btn_icon"
+            android:src="@drawable/ic_edit"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:layout_marginEnd="6dp" />
+
+        <!-- Delete button -->
+        <ImageButton
+            android:id="@+id/btnDelete"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_btn_icon"
+            android:src="@drawable/ic_delete"
+            android:padding="6dp"
+            android:scaleType="fitCenter" />
+    </LinearLayout>
+
+</LinearLayout>

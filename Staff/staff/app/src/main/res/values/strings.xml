@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Project_A</string>
+    <string name="delete_user">Xóa user</string>
+    <string name="status_working">Đang làm</string>
+    <string name="status_off">Nghỉ làm</string>
+    <string name="back">Quay lại</string>
+</resources>

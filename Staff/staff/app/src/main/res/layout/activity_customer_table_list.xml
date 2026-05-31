@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF3EB">
+
+    <!-- Header -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#C47A3A"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Danh sách bàn"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_centerVertical="true"/>
+
+        <TextView
+            android:id="@+id/tvCurrentFloorLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:background="@drawable/bg_capacity_badge"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            android:text="Trệt"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:layout_centerVertical="true"
+            app:backgroundTint="#80000000"/>
+    </RelativeLayout>
+
+    <!-- Floor Selector (Chuẩn theo ảnh) -->
+    <LinearLayout
+        android:id="@+id/floorSelector"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header"
+        android:background="#FFFFFF"
+        android:paddingVertical="12dp"
+        android:paddingHorizontal="16dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnFloorGround"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Trệt"
+            android:gravity="center"
+            android:paddingVertical="10dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_floor_tab_active"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/btnFloor1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Lầu 1"
+            android:gravity="center"
+            android:paddingVertical="10dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_edittext"
+            android:textColor="#3A2A1A"/>
+
+        <TextView
+            android:id="@+id/btnFloor2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Lầu 2"
+            android:gravity="center"
+            android:paddingVertical="10dp"
+            android:background="@drawable/bg_edittext"
+            android:textColor="#3A2A1A"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/floorSelector"
+        android:layout_above="@+id/layoutConfirm">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:padding="8dp"
+            android:alignmentMode="alignMargins">
+
+            <include layout="@layout/item_table" android:id="@+id/table1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_gravity="fill_horizontal" android:layout_columnWeight="1"/>
+            <include layout="@layout/item_table" android:id="@+id/table2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_gravity="fill_horizontal" android:layout_columnWeight="1"/>
+            <include layout="@layout/item_table" android:id="@+id/table3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_gravity="fill_horizontal" android:layout_columnWeight="1"/>
+            <include layout="@layout/item_table" android:id="@+id/table4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_gravity="fill_horizontal" android:layout_columnWeight="1"/>
+            <include layout="@layout/item_table" android:id="@+id/table5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_gravity="fill_horizontal" android:layout_columnWeight="1"/>
+            <include layout="@layout/item_table" android:id="@+id/table6" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_gravity="fill_horizontal" android:layout_columnWeight="1"/>
+
+        </GridLayout>
+    </ScrollView>
+
+    <!-- Confirm Bar (Chuẩn theo ảnh) -->
+    <LinearLayout
+        android:id="@+id/layoutConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#FFF0E6"
+        android:padding="16dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvSelectedTableInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Bàn đã chọn"
+            android:textColor="#3A2A1A"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+
+        <Button
+            android:id="@+id/btnConfirmTable"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:backgroundTint="#C47A3A"
+            android:text="Xác nhận ↗"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:paddingHorizontal="16dp"
+            android:textAllCaps="false"/>
+    </LinearLayout>
+
+</RelativeLayout>

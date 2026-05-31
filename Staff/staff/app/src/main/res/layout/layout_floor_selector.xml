@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_floor_selector"
+    android:orientation="horizontal"
+    android:padding="4dp"
+    android:layout_marginBottom="16dp">
+
+    <!-- Trệt -->
+    <TextView
+        android:id="@+id/btnFloorGround"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:gravity="center"
+        android:paddingVertical="8dp"
+        android:text="Trệt"
+        android:textColor="#3A2A1A"
+        android:textSize="14sp"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Lầu 1 -->
+    <TextView
+        android:id="@+id/btnFloor1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@drawable/bg_floor_tab_active"
+        android:gravity="center"
+        android:paddingVertical="8dp"
+        android:text="Lầu 1"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Lầu 2 -->
+    <TextView
+        android:id="@+id/btnFloor2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:gravity="center"
+        android:paddingVertical="8dp"
+        android:text="Lầu 2"
+        android:textColor="#3A2A1A"
+        android:textSize="14sp"
+        android:clickable="true"
+        android:focusable="true" />
+
+</LinearLayout>

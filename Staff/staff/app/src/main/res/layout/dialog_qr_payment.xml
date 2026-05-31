@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quét mã để thanh toán"
+        android:textColor="#3A2A1A"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <ImageView
+        android:id="@+id/ivQRCode"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/logo_quan"
+        android:scaleType="fitCenter"
+        android:layout_marginBottom="16dp"
+        android:background="#F5F5F5"
+        android:padding="10dp"/>
+
+    <TextView
+        android:id="@+id/tvQRCodeInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ngân hàng: MB Bank\nSTK: 0123456789\nTên: QUAN NHA VIET"
+        android:textColor="#555555"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnPaidOffline"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="TÔI ĐÃ CHUYỂN KHOẢN XONG"
+        android:backgroundTint="#C47A3A"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnCancelPayment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quay lại"
+        android:background="@android:color/transparent"
+        android:textColor="#888888"
+        android:layout_marginTop="8dp"
+        style="@style/Widget.MaterialComponents.Button.TextButton"/>
+
+</LinearLayout>

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="20dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvDialogTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Thêm nguyên liệu"
+        android:textColor="#3A2A1A"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Tên tiếng Việt -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tên tiếng Việt *"
+        android:textColor="#5C3D1E"
+        android:textSize="12sp"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:hint="VD: Gạo tẻ"
+        android:textSize="13sp"
+        android:textColor="#3A2A1A"
+        android:textColorHint="#B0907A"
+        android:paddingHorizontal="10dp"
+        android:backgroundTint="#C8A97A"
+        android:inputType="text"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Tên tiếng Anh -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tên tiếng Anh"
+        android:textColor="#5C3D1E"
+        android:textSize="12sp"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etNameEn"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:hint="VD: White rice"
+        android:textSize="13sp"
+        android:textColor="#3A2A1A"
+        android:textColorHint="#B0907A"
+        android:paddingHorizontal="10dp"
+        android:backgroundTint="#C8A97A"
+        android:inputType="text"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Qty + Unit row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginEnd="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Số lượng hiện có"
+                android:textColor="#5C3D1E"
+                android:textSize="12sp"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/etQty"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:hint="0"
+                android:textSize="13sp"
+                android:textColor="#3A2A1A"
+                android:textColorHint="#B0907A"
+                android:paddingHorizontal="10dp"
+                android:backgroundTint="#C8A97A"
+                android:inputType="numberDecimal" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Đơn vị"
+                android:textColor="#5C3D1E"
+                android:textSize="12sp"
+                android:layout_marginBottom="4dp" />
+
+            <Spinner
+                android:id="@+id/spinnerUnit"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_menu_item" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Tối thiểu -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mức tối thiểu"
+        android:textColor="#5C3D1E"
+        android:textSize="12sp"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etMin"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:hint="0"
+        android:textSize="13sp"
+        android:textColor="#3A2A1A"
+        android:textColorHint="#B0907A"
+        android:paddingHorizontal="10dp"
+        android:backgroundTint="#C8A97A"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Category spinner -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Danh mục"
+        android:textColor="#5C3D1E"
+        android:textSize="12sp"
+        android:layout_marginBottom="4dp" />
+
+    <Spinner
+        android:id="@+id/spinnerCategory"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@drawable/bg_menu_item"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Delete (chỉ hiện khi sửa) -->
+        <Button
+            android:id="@+id/btnDialogDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Xóa"
+            android:backgroundTint="#E24B4A"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:paddingHorizontal="14dp"
+            android:visibility="gone" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+        <!-- Cancel -->
+        <Button
+            android:id="@+id/btnDialogCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Hủy"
+            android:backgroundTint="#D3C5B0"
+            android:textColor="#3A2A1A"
+            android:textSize="13sp"
+            android:paddingHorizontal="14dp"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Save -->
+        <Button
+            android:id="@+id/btnDialogSave"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Lưu"
+            android:backgroundTint="#3A2A1A"
+            android:textColor="#F5EFE6"
+            android:textSize="13sp"
+            android:paddingHorizontal="14dp" />
+    </LinearLayout>
+
+</LinearLayout>
